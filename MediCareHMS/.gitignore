@@ -1,0 +1,40 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
+
+# Publish folder
+publish/
+
+# NuGet
+packages/
+.nuget/
+
+# Test results
+TestResults/
+
+# Coverage
+coverage/
+
+# Environment
+.env
